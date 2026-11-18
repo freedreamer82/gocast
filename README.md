@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/platform-Linux%20%C2%B7%20Wayland-333" alt="Linux / Wayland">
   <img src="https://img.shields.io/badge/receiver-Raspberry%20Pi-C51A4A?logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
   <img src="https://img.shields.io/badge/licence-MIT-blue" alt="MIT">
+  <a href="https://www.paypal.me/marcogarzola"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
 </p>
 
 ---
@@ -514,6 +515,12 @@ gnome-extension/     GNOME Shell extension
 Dependencies run one way: `media`, `portal` and `control` know nobody;
 `discovery` uses only the protocol's port constant; `sender` and `receiver` sit
 on top; `cmd` does nothing but dispatch.
+
+## Support
+
+If this project saved you some time, you can buy me a coffee ☕
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/marcogarzola)
 
 ## Licence
 
